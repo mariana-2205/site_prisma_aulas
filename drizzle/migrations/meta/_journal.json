@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798397103312,
+      "tag": "0000_create_contact_submissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798397256025,
+      "tag": "0001_student_reads_own_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798397272319,
+      "tag": "0002_student_policy_initplan",
+      "breakpoints": true
+    }
+  ]
+}
